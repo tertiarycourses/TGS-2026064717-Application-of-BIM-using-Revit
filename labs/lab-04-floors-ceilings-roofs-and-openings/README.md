@@ -1,6 +1,6 @@
 # Lab 4 — Floors, Ceilings, Roofs and Openings
 
-**Course:** Application of BIM using Revit (TGS-2022015370)  ·  **Topic 02:** BIM Modeling  ·  **Alignment:** LO2 — Develop models and integrate design for BIM
+**Course:** Application of BIM using Revit (TGS-2026064717)  ·  **Topic 02:** BIM Modeling  ·  **Alignment:** LO2 — Develop models and integrate design for BIM
 
 Complete the horizontal envelope of the building: create a floor by picking walls, add a ceiling in a reflected ceiling plan, create a roof by footprint with slope-defining edges and a second roof by extrusion, then cut a vertical shaft opening through the levels.
 

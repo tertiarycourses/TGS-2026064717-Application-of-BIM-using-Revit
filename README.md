@@ -60,7 +60,7 @@ Each lab has its own folder under [labs/](labs/) with a step-by-step README and 
 ├── README.md                        ← you are here
 ├── LG-Application of BIM using Revit.md   ← Learner Guide (Markdown mirror)
 ├── courseware/
-│   ├── Application of BIM using Revit-v10.pptx / .pdf   ← 150-slide trainer deck
+│   ├── Application of BIM using Revit-v11.pptx / .pdf   ← 150-slide trainer deck
 │   ├── LP-Application of BIM using Revit.docx / .pdf    ← Lesson Plan
 │   ├── LG-Application of BIM using Revit.docx / .pdf    ← Learner Guide
 │   └── assets/legacy/               ← teaching graphics

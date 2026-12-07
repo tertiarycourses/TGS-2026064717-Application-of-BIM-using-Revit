@@ -1,6 +1,6 @@
 # Lab 1 — Get Started with Revit
 
-**Course:** Application of BIM using Revit (TGS-2022015370)  ·  **Topic 01:** Introduction to BIM and Revit  ·  **Alignment:** LO1 — Apply Revit for Building Information Modelling (BIM)
+**Course:** Application of BIM using Revit (TGS-2026064717)  ·  **Topic 01:** Introduction to BIM and Revit  ·  **Alignment:** LO1 — Apply Revit for Building Information Modelling (BIM)
 
 Tour the Revit environment on a real model: open the Autodesk sample architecture project, learn the ribbon, Properties palette, Project Browser and drawing area, then navigate plans, elevations, sections and the 3D view.
 

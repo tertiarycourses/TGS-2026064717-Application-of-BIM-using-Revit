@@ -1,6 +1,6 @@
 # Application of BIM using Revit — Hands-On Labs
 
-Ten hands-on Autodesk Revit labs for the WSQ course **Application of BIM using Revit** (TGS-2022015370), aligned to the Skills Framework TSC Building Information Modelling Application (BEV-TEM-3027-1.1-1). Each lab has its own folder with a README and the Revit dataset files it uses (also downloadable from the LMS at https://lms-tms.tertiaryinfotech.com).
+Ten hands-on Autodesk Revit labs for the WSQ course **Application of BIM using Revit** (TGS-2026064717), aligned to the Skills Framework TSC Building Information Modelling Application (BEV-TEM-3027-1.1-1). Each lab has its own folder with a README and the Revit dataset files it uses (also downloadable from the LMS at https://lms-tms.tertiaryinfotech.com).
 
 | Lab | Title | Topic | Datasets |
 |---|---|---|---|

@@ -27,3 +27,22 @@
 **/FG-*
 **/Assessment_Plan_*
 **/AP-*
+
+# Agent tooling is not courseware (github-push-course): only the course builder and its assets are published.
+# wsq-assessment/ holds the model answers and must never be published.
+/.claude/*
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/courseware-build/
+/.claude/skills/courseware-build/*
+!/.claude/skills/courseware-build/build/
+!/.claude/skills/courseware-build/assets/
+__pycache__/
+*.pyc
+
+# superseded versions: only the current version is published
+archive/
+
+# Finder/iCloud conflict copies
+* [2-9].*
+* [2-9]

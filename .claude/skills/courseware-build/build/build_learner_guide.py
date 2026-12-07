@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the WSQ Application of BIM using Revit (TGS-2022015370) Learner Guide
+"""Generate the WSQ Application of BIM using Revit (TGS-2026064717) Learner Guide
 as BOTH a Markdown mirror (LG-*.md at repo root) and a DOCX (courseware/LG-*.docx)
 from one source, so they never diverge.
 

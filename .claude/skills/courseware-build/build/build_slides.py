@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the WSQ Application of BIM using Revit (TGS-2022015370) slide deck
+"""Generate the WSQ Application of BIM using Revit (TGS-2026064717) slide deck
 (all-white Tertiary house style).
 
 Design helpers are the same set used by the tertiary-course-slides skill that

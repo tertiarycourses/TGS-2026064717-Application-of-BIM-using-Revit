@@ -1,6 +1,6 @@
 # Lab 10 — BIM e-Submission Standards Check
 
-**Course:** Application of BIM using Revit (TGS-2022015370)  ·  **Topic 04:** BIM Documentation  ·  **Alignment:** LO4 — Maintain BIM database and develop BIM documentation
+**Course:** Application of BIM using Revit (TGS-2026064717)  ·  **Topic 04:** BIM Documentation  ·  **Alignment:** LO4 — Maintain BIM database and develop BIM documentation
 
 Prepare a model for Singapore BCA BIM e-submission: apply the standard file and view naming formats, verify geo-referencing (SVY21 / SHD) and 1:1 metric scale, check the last-saved views, and assemble the submission cover page with the core information required by the regulatory agencies.
 

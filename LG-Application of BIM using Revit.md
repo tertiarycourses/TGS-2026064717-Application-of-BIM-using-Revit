@@ -1,6 +1,6 @@
 # Application of BIM using Revit — Learner Guide
 
-**WSQ Course Code:** TGS-2022015370  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v10 · 18 August 2026**
+**WSQ Course Code:** TGS-2026064717  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v11 · 7 December 2026**
 
 ## Contents
 
@@ -29,7 +29,7 @@
 
 ## Introduction
 
-This Learner Guide accompanies the WSQ course Application of BIM using Revit (TGS-2022015370), conducted by Tertiary Infotech Academy Pte Ltd. It provides step-by-step instructions for the 10 hands-on Autodesk Revit labs, organised by the four course topics, and is aligned to the Skills Framework TSC Building Information Modelling Application (BEV-TEM-3027-1.1-1). Every lab maps to a course learning outcome, and everything assessed in the final Written Assessment (K1–K10) and Practical Performance (A1–A9) is taught in these pages.
+This Learner Guide accompanies the WSQ course Application of BIM using Revit (TGS-2026064717), conducted by Tertiary Infotech Academy Pte Ltd. It provides step-by-step instructions for the 10 hands-on Autodesk Revit labs, organised by the four course topics, and is aligned to the Skills Framework TSC Building Information Modelling Application (BEV-TEM-3027-1.1-1). Every lab maps to a course learning outcome, and everything assessed in the final Written Assessment (K1–K10) and Practical Performance (A1–A9) is taught in these pages.
 
 Use this guide alongside the course slides and the lab dataset files in the labs/ folder of the course repository (also downloadable from the LMS). Each lab has its own folder containing a README with the full steps plus the Revit project files (.rvt) it uses. The guide is your open-book companion during the final assessment.
 

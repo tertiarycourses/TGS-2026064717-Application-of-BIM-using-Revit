@@ -1,6 +1,6 @@
 # Lab 2 — Convert 2D Information into a 3D Model
 
-**Course:** Application of BIM using Revit (TGS-2022015370)  ·  **Topic 01:** Introduction to BIM and Revit  ·  **Alignment:** LO1 — Apply Revit for Building Information Modelling (BIM)
+**Course:** Application of BIM using Revit (TGS-2026064717)  ·  **Topic 01:** Introduction to BIM and Revit  ·  **Alignment:** LO1 — Apply Revit for Building Information Modelling (BIM)
 
 Turn a 2D PDF floor plan into an intelligent 3D model: create gridlines and walls to match the drawing, set the exterior walls to the 12" Generic type and interior walls to the 6" Generic type, constrain wall tops to Level 2 and give the corner a 30 ft radius — then add construction information to the model.
 

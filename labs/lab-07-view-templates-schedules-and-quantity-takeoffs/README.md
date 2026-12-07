@@ -1,6 +1,6 @@
 # Lab 7 — View Templates, Schedules and Quantity Takeoffs
 
-**Course:** Application of BIM using Revit (TGS-2022015370)  ·  **Topic 03:** BIM Application  ·  **Alignment:** LO3 — Apply BIM and check the output
+**Course:** Application of BIM using Revit (TGS-2026064717)  ·  **Topic 03:** BIM Application  ·  **Alignment:** LO3 — Apply BIM and check the output
 
 Operate BIM to produce controlled, quantified output: build a furniture-layout view with a scope box and visibility/graphic overrides and save it as a view template, then create a door schedule and a wall material takeoff, and add a calculated-value field for a preliminary cost estimate.
 

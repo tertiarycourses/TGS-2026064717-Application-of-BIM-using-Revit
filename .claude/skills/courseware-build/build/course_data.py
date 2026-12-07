@@ -1,5 +1,5 @@
 """
-SINGLE SOURCE OF TRUTH — WSQ Application of BIM using Revit (TGS-2022015370).
+SINGLE SOURCE OF TRUTH — WSQ Application of BIM using Revit (TGS-2026064717).
 
 Every artifact (PPT, LP, LG + LG.md, labs index) is generated from this module
 plus data_domain1.py … data_domain4.py (one per course topic) and
@@ -13,7 +13,7 @@ Final assessment on Day 2: WA (SAQ) 1 hour + Practical Performance 1 hour.
 # ------------------------------------------------------------------ metadata
 TITLE        = "Application of BIM using Revit"
 SHORT_TITLE  = "Application of BIM using Revit"
-COURSE_CODE  = "TGS-2022015370"
+COURSE_CODE  = "TGS-2026064717"
 VERSION      = "v10"
 VERSION_DATE = "18 August 2026"
 ORG          = "Tertiary Infotech Academy Pte Ltd"

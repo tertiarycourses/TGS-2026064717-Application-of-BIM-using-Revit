@@ -1,6 +1,6 @@
 # Lab 9 — Sheets, Worksharing and Linked Models
 
-**Course:** Application of BIM using Revit (TGS-2022015370)  ·  **Topic 04:** BIM Documentation  ·  **Alignment:** LO4 — Maintain BIM database and develop BIM documentation
+**Course:** Application of BIM using Revit (TGS-2026064717)  ·  **Topic 04:** BIM Documentation  ·  **Alignment:** LO4 — Maintain BIM database and develop BIM documentation
 
 Develop the construction documentation and maintain the shared model: compose a drawing sheet with a title block and viewports, add a callout and a section view, link a CAD file, enable worksharing to create a central model with worksets, and organise the project into phases.
 

@@ -1,6 +1,6 @@
 # Lab 6 — Terrain, Building Pad and Conceptual Mass
 
-**Course:** Application of BIM using Revit (TGS-2022015370)  ·  **Topic 02:** BIM Modeling  ·  **Alignment:** LO2 — Develop models and integrate design for BIM
+**Course:** Application of BIM using Revit (TGS-2026064717)  ·  **Topic 02:** BIM Modeling  ·  **Alignment:** LO2 — Develop models and integrate design for BIM
 
 Set the building into its site: create a toposurface by placing points at different elevations, add a building pad from the foundation footprint, frame the 3D view with a section box, apply a grass material — then explore an in-place conceptual mass and preview generative design with Dynamo.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the WSQ Application of BIM using Revit (TGS-2022015370) Lesson Plan
+"""Generate the WSQ Application of BIM using Revit (TGS-2026064717) Lesson Plan
 (LP) DOCX in the Tertiary house format.
 
 Cover page + Document Version Control Record + auto TOC + Arial 11pt body +

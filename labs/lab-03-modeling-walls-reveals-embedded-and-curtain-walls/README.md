@@ -1,6 +1,6 @@
 # Lab 3 — Modeling Walls — Reveals, Embedded and Curtain Walls
 
-**Course:** Application of BIM using Revit (TGS-2022015370)  ·  **Topic 02:** BIM Modeling  ·  **Alignment:** LO2 — Develop models and integrate design for BIM
+**Course:** Application of BIM using Revit (TGS-2026064717)  ·  **Topic 02:** BIM Modeling  ·  **Alignment:** LO2 — Develop models and integrate design for BIM
 
 Work with advanced wall modeling on the Embed Walls project: place brick-course wall reveals on an elevation, duplicate a wall type into a new Vertical Cladding type, embed the new walls into an existing wall with Cut Geometry, and add a curtain wall with grids and mullions.
 

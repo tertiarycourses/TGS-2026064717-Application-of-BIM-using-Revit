@@ -1,6 +1,6 @@
 # Lab 8 — Energy Analysis and Design Compliance Checks
 
-**Course:** Application of BIM using Revit (TGS-2022015370)  ·  **Topic 03:** BIM Application  ·  **Alignment:** LO3 — Apply BIM and check the output
+**Course:** Application of BIM using Revit (TGS-2026064717)  ·  **Topic 03:** BIM Application  ·  **Alignment:** LO3 — Apply BIM and check the output
 
 Analyse design performance and check compliance: set the project location and energy settings, generate the energy analytical model, run a systems analysis (EnergyPlus), read the results and reports, and run an Interference Check between structural and architectural elements to find clashes.
 

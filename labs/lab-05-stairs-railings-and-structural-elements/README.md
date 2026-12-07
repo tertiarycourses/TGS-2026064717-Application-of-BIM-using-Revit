@@ -1,6 +1,6 @@
 # Lab 5 — Stairs, Railings and Structural Elements
 
-**Course:** Application of BIM using Revit (TGS-2022015370)  ·  **Topic 02:** BIM Modeling  ·  **Alignment:** LO2 — Develop models and integrate design for BIM
+**Course:** Application of BIM using Revit (TGS-2026064717)  ·  **Topic 02:** BIM Modeling  ·  **Alignment:** LO2 — Develop models and integrate design for BIM
 
 Add vertical circulation and the load path: assemble a stair from runs and landings, host a railing on a floor edge with Sketch Path, then place structural columns on the grid intersections and frame them with beams, a beam system and a brace.
 
